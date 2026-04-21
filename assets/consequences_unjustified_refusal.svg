@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="884.8" height="180" viewBox="0 0 884.8 180" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 24px; fill: #2F76B8; font-weight: bold; }
+      .label { font-family: Arial, sans-serif; font-size: 13px; fill: #5F7488; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="884.8" height="180" fill="#F8FBFF"/>
+
+  <!-- Title -->
+  <text x="442.4" y="38" text-anchor="middle" class="title">
+    Consequences of Unjustified Refusal
+  </text>
+
+  <!-- Center visual -->
+  <g transform="translate(300,55) scale(0.85)">
+
+    <!-- Document denied -->
+    <rect x="0" y="0" width="90" height="110" rx="8" fill="#E6F2FF" stroke="#8FC2F2"/>
+    <line x1="15" y1="20" x2="75" y2="20" stroke="#2F76B8" stroke-width="4"/>
+    <line x1="15" y1="40" x2="65" y2="40" stroke="#8FC2F2" stroke-width="3"/>
+
+    <!-- Red cross (denial) -->
+    <g>
+      <line x1="20" y1="70" x2="70" y2="100" stroke="#2F76B8" stroke-width="4">
+        <animate attributeName="opacity" values="0;1;1" dur="1.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="70" y1="70" x2="20" y2="100" stroke="#2F76B8" stroke-width="4">
+        <animate attributeName="opacity" values="0;1;1" dur="1.2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- Arrow to sanction -->
+    <path d="M100 55 L160 55" stroke="#2F76B8" stroke-width="3">
+      <animate attributeName="stroke-dasharray" values="0,100;100,0" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Gavel / sanction -->
+    <g transform="translate(170,15)">
+      <rect x="0" y="0" width="40" height="15" fill="#2F76B8"/>
+      <rect x="25" y="12" width="10" height="40" fill="#8FC2F2"/>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 20 40; -15 20 40; 0 20 40"
+        dur="1.5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Penalty symbol -->
+    <circle cx="250" cy="60" r="20" fill="#DCEEFF"/>
+    <text x="250" y="65" text-anchor="middle" font-size="18" fill="#2F76B8">₱</text>
+
+  </g>
+
+  <!-- Bottom label -->
+  <text x="442.4" y="160" text-anchor="middle" class="label">
+    Liability • Damages • Court Enforcement
+  </text>
+
+</svg>

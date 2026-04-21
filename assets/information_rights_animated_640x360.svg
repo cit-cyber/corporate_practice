@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 28px; fill: #2F76B8; font-weight: bold; }
+      .label { font-family: Arial, sans-serif; font-size: 14px; fill: #5F7488; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="360" fill="#F8FBFF"/>
+
+  <!-- Title -->
+  <text x="320" y="50" text-anchor="middle" class="title">Information Rights</text>
+
+  <!-- Document Stack -->
+  <rect x="200" y="120" width="240" height="120" rx="10" fill="#E6F2FF"/>
+  <rect x="210" y="110" width="240" height="120" rx="10" fill="#DCEEFF"/>
+  <rect x="220" y="100" width="240" height="120" rx="10" fill="#BCD9F6"/>
+
+  <!-- Animated Lines (Text Content) -->
+  <line x1="240" y1="130" x2="420" y2="130" stroke="#2F76B8" stroke-width="3">
+    <animate attributeName="x2" from="240" to="420" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <line x1="240" y1="160" x2="380" y2="160" stroke="#8FC2F2" stroke-width="3">
+    <animate attributeName="x2" from="240" to="380" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <line x1="240" y1="190" x2="400" y2="190" stroke="#2F76B8" stroke-width="3">
+    <animate attributeName="x2" from="240" to="400" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Magnifying Glass -->
+  <circle cx="460" cy="220" r="25" fill="none" stroke="#2F76B8" stroke-width="4"/>
+  <line x1="480" y1="240" x2="510" y2="270" stroke="#2F76B8" stroke-width="4"/>
+
+  <!-- Animated Eye -->
+  <ellipse cx="150" cy="200" rx="30" ry="15" fill="#E4F1FF"/>
+  <circle cx="150" cy="200" r="7" fill="#2F76B8">
+    <animate attributeName="cx" values="145;155;145" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Labels -->
+  <text x="320" y="320" text-anchor="middle" class="label">
+    Inspection • Transparency • Access to Corporate Records
+  </text>
+
+</svg>

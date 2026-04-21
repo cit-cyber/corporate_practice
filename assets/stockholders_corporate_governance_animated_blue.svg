@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="620" viewBox="0 0 800 620" role="img" aria-labelledby="title desc">
+  <title id="title">Stockholders and Members: Rights, Duties, Remedies, and Corporate Governance Mechanics</title>
+  <desc id="desc">Animated infographic style SVG depicting stockholders, members, rights, duties, remedies, voting, and governance mechanics using a blue corporate palette.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#E6F2FF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="100" y1="90" x2="700" y2="530" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#F2F8FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F76B8"/>
+      <stop offset="1" stop-color="#8FC2F2"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5F7488" flood-opacity="0.15"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2F76B8" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="620" rx="36" fill="url(#bg)"/>
+  <circle cx="120" cy="96" r="72" fill="#E4F1FF" opacity="0.9">
+    <animate attributeName="r" values="68;74;68" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="694" cy="118" r="60" fill="#DCEEFF" opacity="0.9">
+    <animate attributeName="cy" values="118;110;118" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="96" cy="520" r="82" fill="#F2F8FF" opacity="0.9">
+    <animate attributeName="cx" values="96;106;96" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="72" width="660" height="476" rx="28" fill="url(#panel)" stroke="#BCD9F6" stroke-width="2.2"/>
+  </g>
+
+  <text x="400" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#2F76B8">Stockholders and Members</text>
+  <text x="400" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#5F7488">Rights, Duties, Remedies, and Corporate Governance Mechanics</text>
+
+  <!-- central governance hub -->
+  <g transform="translate(400 315)" filter="url(#soft)">
+    <circle r="76" fill="#E6F2FF" stroke="#8FC2F2" stroke-width="3"/>
+    <circle r="54" fill="url(#accent)" opacity="0.95"/>
+    <path d="M-18 -6h36M-18 8h36M-10 -20v40M10 -20v40" stroke="#F8FBFF" stroke-width="4.5" stroke-linecap="round" opacity="0.95"/>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite" additive="sum"/>
+  </g>
+
+  <!-- orbit nodes -->
+  <g>
+    <!-- Rights -->
+    <g transform="translate(214 222)" filter="url(#soft)">
+      <rect x="-86" y="-52" width="172" height="104" rx="22" fill="#F8FBFF" stroke="#BCD9F6" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="22" fill="#DCEEFF"/>
+      <path d="M-10 -10l6 7 14-16" fill="none" stroke="#2F76B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="stroke-dasharray" values="0,40;40,0;40,0" dur="3.5s" repeatCount="indefinite"/>
+      </path>
+      <text x="0" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#2F76B8">Rights</text>
+      <text x="0" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#5F7488">vote • inspect • participate</text>
+      <animateTransform attributeName="transform" type="translate" values="214 222;214 214;214 222" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Duties -->
+    <g transform="translate(586 222)" filter="url(#soft)">
+      <rect x="-86" y="-52" width="172" height="104" rx="22" fill="#F8FBFF" stroke="#BCD9F6" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="22" fill="#DCEEFF"/>
+      <path d="M-12 -2c4-10 9-15 12-15s8 5 12 15c0 11-9 18-12 20-3-2-12-9-12-20Z" fill="#2F76B8" opacity="0.9"/>
+      <text x="0" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#2F76B8">Duties</text>
+      <text x="0" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#5F7488">good faith • compliance</text>
+      <animateTransform attributeName="transform" type="translate" values="586 222;586 230;586 222" dur="5.8s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Remedies -->
+    <g transform="translate(214 418)" filter="url(#soft)">
+      <rect x="-86" y="-52" width="172" height="104" rx="22" fill="#F8FBFF" stroke="#BCD9F6" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="22" fill="#DCEEFF"/>
+      <path d="M-14 0h28M-7 -8v16" stroke="#2F76B8" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#2F76B8">Remedies</text>
+      <text x="0" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#5F7488">appraisal • derivative suit</text>
+      <animateTransform attributeName="transform" type="translate" values="214 418;220 418;214 418" dur="5.2s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Governance -->
+    <g transform="translate(586 418)" filter="url(#soft)">
+      <rect x="-86" y="-52" width="172" height="104" rx="22" fill="#F8FBFF" stroke="#BCD9F6" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="22" fill="#DCEEFF"/>
+      <rect x="-12" y="-22" width="24" height="24" rx="5" fill="#2F76B8"/>
+      <path d="M-6 -4h12M-6 -10h12M-6 -16h12" stroke="#F8FBFF" stroke-width="2.6" stroke-linecap="round"/>
+      <text x="0" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#2F76B8">Governance</text>
+      <text x="0" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#5F7488">board • notice • quorum</text>
+      <animateTransform attributeName="transform" type="translate" values="586 418;580 418;586 418" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- connection lines -->
+  <g stroke="#8FC2F2" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M280 245C318 260 338 274 352 284">
+      <animate attributeName="stroke-dasharray" values="0,180;180,0;180,0" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M520 245C482 260 462 274 448 284">
+      <animate attributeName="stroke-dasharray" values="0,180;180,0;180,0" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M280 392C318 376 338 362 352 348">
+      <animate attributeName="stroke-dasharray" values="0,180;180,0;180,0" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M520 392C482 376 462 362 448 348">
+      <animate attributeName="stroke-dasharray" values="0,180;180,0;180,0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- stockholders / members figures -->
+  <g transform="translate(104 170)">
+    <circle cx="0" cy="0" r="14" fill="#8FC2F2"/>
+    <rect x="-11" y="18" width="22" height="34" rx="9" fill="#2F76B8"/>
+    <rect x="-35" y="26" width="22" height="42" rx="10" fill="#BCD9F6"/>
+    <circle cx="-24" cy="8" r="12" fill="#DCEEFF"/>
+    <rect x="13" y="26" width="22" height="42" rx="10" fill="#BCD9F6"/>
+    <circle cx="24" cy="8" r="12" fill="#DCEEFF"/>
+    <animateTransform attributeName="transform" type="translate" values="104 170;104 165;104 170" dur="4.2s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(696 170)">
+    <circle cx="0" cy="0" r="14" fill="#8FC2F2"/>
+    <rect x="-11" y="18" width="22" height="34" rx="9" fill="#2F76B8"/>
+    <rect x="-35" y="26" width="22" height="42" rx="10" fill="#BCD9F6"/>
+    <circle cx="-24" cy="8" r="12" fill="#DCEEFF"/>
+    <rect x="13" y="26" width="22" height="42" rx="10" fill="#BCD9F6"/>
+    <circle cx="24" cy="8" r="12" fill="#DCEEFF"/>
+    <animateTransform attributeName="transform" type="translate" values="696 170;696 175;696 170" dur="4.6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- bottom mechanics strip -->
+  <g transform="translate(118 500)">
+    <rect x="0" y="0" width="564" height="30" rx="15" fill="#E4F1FF"/>
+    <rect x="12" y="7" width="86" height="16" rx="8" fill="#2F76B8" opacity="0.2"/>
+    <text x="55" y="19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2F76B8">Notice</text>
+    <rect x="122" y="7" width="86" height="16" rx="8" fill="#2F76B8" opacity="0.2"/>
+    <text x="165" y="19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2F76B8">Agenda</text>
+    <rect x="232" y="7" width="86" height="16" rx="8" fill="#2F76B8" opacity="0.2"/>
+    <text x="275" y="19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2F76B8">Quorum</text>
+    <rect x="342" y="7" width="86" height="16" rx="8" fill="#2F76B8" opacity="0.2"/>
+    <text x="385" y="19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2F76B8">Voting</text>
+    <rect x="452" y="7" width="100" height="16" rx="8" fill="#2F76B8" opacity="0.2"/>
+    <text x="502" y="19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2F76B8">Minutes</text>
+    <animate attributeName="opacity" values="0.96;1;0.96" dur="3s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- subtle animated dots -->
+  <g fill="#2F76B8" opacity="0.35">
+    <circle cx="352" cy="284" r="4"><animate attributeName="r" values="4;6;4" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="448" cy="284" r="4"><animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="352" cy="348" r="4"><animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="448" cy="348" r="4"><animate attributeName="r" values="4;6;4" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

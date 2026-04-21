@@ -1,0 +1,48 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+
+  <ns0:defs>
+    <ns0:style>
+      .title { font-family: Arial, sans-serif; font-size: 34px; fill: #2F76B8; font-weight: bold; }
+      .label { font-family: Arial, sans-serif; font-size: 16px; fill: #5F7488; }
+    </ns0:style>
+  </ns0:defs>
+
+  
+  <ns0:rect width="800" height="620" fill="#F8FBFF" />
+
+  
+  <ns0:text x="400" y="80" text-anchor="middle" class="title">Economic Rights</ns0:text>
+
+  
+  <ns0:g transform="translate(150,200)">
+    <ns0:rect x="0" y="200" width="60" height="0" fill="#2F76B8">
+      <ns0:animate attributeName="height" from="0" to="150" dur="1.5s" fill="freeze" />
+      <ns0:animate attributeName="y" from="200" to="50" dur="1.5s" fill="freeze" />
+    </ns0:rect>
+    <ns0:rect x="100" y="200" width="60" height="0" fill="#8FC2F2">
+      <ns0:animate attributeName="height" from="0" to="120" dur="1.5s" fill="freeze" />
+      <ns0:animate attributeName="y" from="200" to="80" dur="1.5s" fill="freeze" />
+    </ns0:rect>
+    <ns0:rect x="200" y="200" width="60" height="0" fill="#BCD9F6">
+      <ns0:animate attributeName="height" from="0" to="180" dur="1.5s" fill="freeze" />
+      <ns0:animate attributeName="y" from="200" to="20" dur="1.5s" fill="freeze" />
+    </ns0:rect>
+  </ns0:g>
+
+  
+  <ns0:circle cx="600" cy="300" r="40" fill="#E4F1FF">
+    <ns0:animate attributeName="cy" values="300;280;300" dur="2s" repeatCount="indefinite" />
+  </ns0:circle>
+  <ns0:text x="600" y="308" text-anchor="middle" font-size="24" fill="#2F76B8">&#8369;</ns0:text>
+
+  
+  <ns0:path d="M200 500 L400 400 L600 450" stroke="#2F76B8" stroke-width="4" fill="none">
+    <ns0:animate attributeName="stroke-dasharray" from="0,1000" to="1000,0" dur="2s" fill="freeze" />
+  </ns0:path>
+
+  
+  <ns0:text x="400" y="560" text-anchor="middle" class="label">
+    Dividends &#8226; Profit Sharing &#8226; Ownership Benefits
+  </ns0:text>
+
+</ns0:svg>

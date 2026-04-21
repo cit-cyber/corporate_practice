@@ -1,0 +1,39 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+
+  <ns0:defs>
+    <ns0:style>
+      .title { font-family: Arial, sans-serif; font-size: 28px; fill: #2F76B8; font-weight: bold; }
+      .label { font-family: Arial, sans-serif; font-size: 14px; fill: #5F7488; }
+    </ns0:style>
+  </ns0:defs>
+
+  <ns0:rect width="640" height="360" fill="#F8FBFF" />
+
+  <ns0:g transform="translate(200,100)">
+
+    
+    <ns0:rect x="0" y="0" width="100" height="120" rx="10" fill="#E6F2FF" stroke="#8FC2F2" />
+    <ns0:line x1="20" y1="30" x2="80" y2="30" stroke="#2F76B8" stroke-width="4" />
+    <ns0:line x1="20" y1="55" x2="70" y2="55" stroke="#8FC2F2" stroke-width="3" />
+
+    
+    <ns0:line x1="25" y1="80" x2="75" y2="110" stroke="#2F76B8" stroke-width="4" />
+    <ns0:line x1="75" y1="80" x2="25" y2="110" stroke="#2F76B8" stroke-width="4" />
+
+    
+    <ns0:path d="M110 60 L170 60" stroke="#2F76B8" stroke-width="3">
+      <ns0:animate attributeName="stroke-dasharray" values="0,100;100,0" dur="1.5s" repeatCount="indefinite" />
+    </ns0:path>
+
+    
+    <ns0:g transform="translate(180,20)">
+      <ns0:rect x="0" y="0" width="45" height="15" fill="#2F76B8" />
+      <ns0:rect x="28" y="12" width="10" height="45" fill="#8FC2F2" />
+      <ns0:animateTransform attributeName="transform" type="rotate" values="0 22 40; -15 22 40; 0 22 40" dur="1.5s" repeatCount="indefinite" />
+    </ns0:g>
+
+    
+    <ns0:circle cx="260" cy="60" r="20" fill="#DCEEFF" />
+    </ns0:g>
+
+  </ns0:svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <style>
+      .title { font-family: Arial, sans-serif; font-size: 28px; fill: #2F76B8; font-weight: bold; }
+      .label { font-family: Arial, sans-serif; font-size: 14px; fill: #5F7488; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="360" fill="#F8FBFF"/>
+
+  <!-- Title -->
+  <text x="320" y="50" text-anchor="middle" class="title">Control Rights</text>
+
+  <!-- Boardroom Table -->
+  <rect x="120" y="180" width="400" height="40" rx="10" fill="#BCD9F6"/>
+
+  <!-- Animated People (Decision Makers) -->
+  <circle cx="200" cy="150" r="15" fill="#2F76B8"/>
+  <circle cx="320" cy="150" r="15" fill="#8FC2F2"/>
+  <circle cx="440" cy="150" r="15" fill="#2F76B8"/>
+
+  <!-- Voting Check Marks -->
+  <text x="200" y="155" text-anchor="middle" fill="#FFFFFF" font-size="14">✓</text>
+  <text x="320" y="155" text-anchor="middle" fill="#FFFFFF" font-size="14">✓</text>
+  <text x="440" y="155" text-anchor="middle" fill="#FFFFFF" font-size="14">✕</text>
+
+  <!-- Animated Gavel -->
+  <g transform="translate(300,230)">
+    <rect x="0" y="0" width="60" height="10" fill="#5F7488"/>
+    <rect x="20" y="-30" width="20" height="30" fill="#2F76B8">
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 30 0; -20 30 0; 0 30 0"
+        dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Control Arrow -->
+  <path d="M180 260 L320 220 L460 260" stroke="#2F76B8" stroke-width="3" fill="none">
+    <animate attributeName="stroke-dasharray" from="0,1000" to="1000,0" dur="2s" fill="freeze"/>
+  </path>
+
+  <!-- Labels -->
+  <text x="320" y="320" text-anchor="middle" class="label">
+    Voting Power • Board Decisions • Corporate Direction
+  </text>
+
+</svg>
